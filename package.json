@@ -1,0 +1,20 @@
+{
+  "name": "@hossam954074/cli_project",
+  "version": "1.0.2",
+  "description": "A simple CLI tool for managing programming courses with add, list, and delete functionality",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "cli_project": "index.js"
+  },
+  "keywords": ["cli", "course", "management", "education", "command-line", "courses"],
+  "author": "hossam954074",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "commander": "^14.0.1",
+    "inquirer": "^10.0.1"
+  }
+}
